@@ -59,21 +59,21 @@ const PORTFOLIO_DATA = {
       degree: "HSC (Higher Secondary Certificate)",
       institution: "St.Xavier’s Hr.Sec.School, Palayamkottai, Tirunelveli, India",
       period: "Apr 2024",
-      score: null,
+      score: 88.5,
       type: "school"
     },
     {
       degree: "SSLC (Secondary School Leaving Certificate)",
       institution: "St.Xavier’s Hr.Sec.School, Palayamkottai, Tirunelveli, India",
       period: "Apr 2022",
-      score: null,
+      score: 92.6,
       type: "school"
     }
   ],
 
   skills: {
     "Programming Languages": ["Java", "C++"],
-    "Web Technologies": ["React.js", "JavaScript", "HTML", "CSS"],
+    "Web Technologies": ["React.js", "JavaScript", "CSS"],
     "Frameworks & Architecture": ["Spring Boot", "Microservices", "REST APIs"],
     "Databases": ["Oracle", "MongoDB"],
     "Developer Tools": ["Git", "GitHub", "Postman"],
@@ -107,33 +107,13 @@ const PORTFOLIO_DATA = {
       githubPlaceholderText: "Repository URL pending user input",
       livePlaceholderText: "Deployment link pending user input"
     },
-    {
-      id: "project-placeholder",
-      isPlaceholder: true,
-      title: "[Second Project – Ready for Your Details]",
-      status: "Editable Placeholder",
-      technologies: [
-        "[Add Technology 1]",
-        "[Add Technology 2]",
-        "[Add Technology 3]"
-      ],
-      highlights: [
-        "[Add primary feature, architecture, or system design detail here]",
-        "[Add frontend/backend capabilities, APIs, or database implementation]",
-        "[Add performance results, user impact, or test coverage metric]"
-      ],
-      githubUrl: null,
-      liveUrl: null,
-      githubPlaceholderText: "Repository URL pending",
-      livePlaceholderText: "Live Demo URL pending"
-    }
   ],
 
   achievements: [
     {
       title: "Data Structures & Algorithms",
       badge: "Competitive Programming",
-      details: "Solved 200+ problems across LeetCode.",
+      details: "Solved 150+ problems across LeetCode.",
       metric: "LeetCode Contest Rating: 1473"
     },
     {
